@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="mainn.css">
+    <link href="https://fonts.googleapis.com/css2?family=Aladin&family=Gabarito:opsz,wght@10..100,400&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="navbar">
+ 
+      <a href="index.html" class="logo">
+        <img src="Imagenes/LOGO.png" alt="Logo Danna Muñoz">
+      </a>
+
+
+      <button class="menu-toggle" id="menu-toggle"
+              aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú">
+        ☰
+      </button>
+
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="acerca.html">Acerca de mí</a></li>
+        <li><a href="servicios.html">Mis Servicios</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+    <main>
+        <section>
+            <h2>CONTACTO</h2>
+            <p><strong>Correo:</strong> <a href="mailto:danncath12@gmail.com">danncath12@gmail.com</a></p>
+            <p><strong>Telefono:</strong> <a href="tel:+34634211184">+34 634 211 184</a></p>
+            <p><strong>Pinterest:</strong> <a href="https://www.pinterest.com/dannamunoz_graphicdesigner/" target="_blank">dannamunoz_graphicdesigner</a></p>
+            <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/danna-muñoz-905050266" target="_blank">Danna Muñoz</a></p>
+        </section>
+    </main>
+
+    <main>
+    <h3>Envíame un mensaje</h3>
+    <form action="https://formsubmit.co/danncath12@gmail.com" method="POST">
+        <label for="name">Nombre:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Correo:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Mensaje:</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+    <button type="submit">Enviar</button>
+
+     <input type="hidden" name="_captcha" value="false">
+    </form>
+    </main>
+    
+    <footer>
+    <p>© 2025 Danna Muñoz</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
